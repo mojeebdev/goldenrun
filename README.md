@@ -71,7 +71,7 @@ Your device sends only the inputs of each shot. Our server replays every shot wi
 
 <img src="public/media/mojeeb-titilayo-480.jpg" alt="Mojeeb Titilayo" width="120" align="left" />
 
-**[Mojeeb Titilayo](https://mojeeb.xyz)**, product engineer and strategist, conceived and built The Golden Run. He enjoys turning unexpected ideas into real, usable experiences. Follow [@MojeebMotion](https://x.com/MojeebMotion) on X.
+**[Mojeeb Titilayo](https://mojeeb.xyz)**, product engineer and strategist, conceived and built The Golden Run. He enjoys turning unexpected ideas into real, usable experiences. Follow [@mojeebdev](https://x.com/mojeebdev) on X.
 
 The game is published by **[BlindspotLab Limited](https://blindspotlab.xyz)**, an AI-native product studio focused on turning ideas into working products.
 
